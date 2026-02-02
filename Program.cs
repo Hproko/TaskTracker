@@ -13,6 +13,17 @@ internal class Program {
             return;
         }        
         
+        TasksControl taskList = new TasksControl();
+        
+        string path = "tasks.json";
+        
+        if (!File.Exists(path))
+        {
+            Json.escreveJson(taskList, path);
+        }
+
+        taskList = Json.leJson(path);
+
         //
         // Comandos aceitos
         // add
@@ -25,6 +36,18 @@ internal class Program {
         switch (args[0])
         {
             case "add":
+                string taskDescription = args[1];
+                try
+                {                    
+                    Task newTask = new Task(taskList.NextId, taskDescription, TaskEstado.Todo);
+                    taskList.NextId++;
+                    taskList.Tasks.Add(newTask);
+                    Json.escreveJson(taskList, path);
+                }
+                catch(Exception e)
+                {
+                    System.Console.WriteLine(e.Message);
+                }
                 break;
 
             case "update":
