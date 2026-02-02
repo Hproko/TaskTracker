@@ -1,0 +1,14 @@
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\bin\Debug\net9.0\task-tracker.exe
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\bin\Debug\net9.0\task-tracker.deps.json
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\bin\Debug\net9.0\task-tracker.runtimeconfig.json
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\bin\Debug\net9.0\task-tracker.dll
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\bin\Debug\net9.0\task-tracker.pdb
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\obj\Debug\net9.0\task-tracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\obj\Debug\net9.0\task-tracker.AssemblyInfoInputs.cache
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\obj\Debug\net9.0\task-tracker.AssemblyInfo.cs
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\obj\Debug\net9.0\task-tracker.csproj.CoreCompileInputs.cache
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\obj\Debug\net9.0\task-tracker.dll
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\obj\Debug\net9.0\refint\task-tracker.dll
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\obj\Debug\net9.0\task-tracker.pdb
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\obj\Debug\net9.0\task-tracker.genruntimeconfig.cache
+C:\Users\henri\OneDrive\Área de Trabalho\Backend\task-tracker\obj\Debug\net9.0\ref\task-tracker.dll
