@@ -5,6 +5,8 @@ public class Task
     public string Description { get; set; }
     public TaskEstado Status {get; set;}
 
+    public DateTime CreatedAt {get; set;}
+    public DateTime UpdateAt {get; set;}
     public Task(int id, string description, TaskEstado status)
     {
         Id = id;
@@ -16,6 +18,7 @@ public class Task
 
         Description = description;
         Status = status;
+        CreatedAt = DateTime.Now;
     }
 
 }

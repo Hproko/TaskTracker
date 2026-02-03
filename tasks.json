@@ -1,15 +1,12 @@
 {
-  "NextId": 2,
+  "NextId": 1,
   "Tasks": [
     {
       "Id": 0,
-      "Description": "Teste 2",
-      "Status": 2
-    },
-    {
-      "Id": 1,
-      "Description": "2",
-      "Status": 2
+      "Description": "nova task",
+      "Status": 2,
+      "CreatedAt": "2026-02-02T21:24:23.1592735-03:00",
+      "UpdateAt": "0001-01-01T00:00:00"
     }
   ]
 }
